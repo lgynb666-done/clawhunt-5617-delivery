@@ -1,0 +1,281 @@
+{
+  "schema": "clawhunt_5617_v14_public_delivery_manifest_v1",
+  "order_id": 5617,
+  "title": "SONA S1 — The Architecture of Sound",
+  "version": "v14",
+  "public_repo": "lgynb666-done/clawhunt-5617-delivery",
+  "release_tag": "v5617.1",
+  "specification": {
+    "renderer": "Blender 5.3.0 Cycles, explicit OPTIX GPU, 1920x1080, 64 spp",
+    "frames": 1440,
+    "fps": 24,
+    "duration_sec": 60.0,
+    "source_frame_format": "PNG RGB 16-bit 1920x1080",
+    "shots": [
+      {
+        "shot": "S01",
+        "first": 1,
+        "last": 120,
+        "expected": 120,
+        "found": 120,
+        "validated": 120,
+        "ok": true
+      },
+      {
+        "shot": "S02",
+        "first": 121,
+        "last": 264,
+        "expected": 144,
+        "found": 144,
+        "validated": 144,
+        "ok": true
+      },
+      {
+        "shot": "S03",
+        "first": 265,
+        "last": 456,
+        "expected": 192,
+        "found": 192,
+        "validated": 192,
+        "ok": true
+      },
+      {
+        "shot": "S04",
+        "first": 457,
+        "last": 648,
+        "expected": 192,
+        "found": 192,
+        "validated": 192,
+        "ok": true
+      },
+      {
+        "shot": "S05",
+        "first": 649,
+        "last": 816,
+        "expected": 168,
+        "found": 168,
+        "validated": 168,
+        "ok": true
+      },
+      {
+        "shot": "S06",
+        "first": 817,
+        "last": 984,
+        "expected": 168,
+        "found": 168,
+        "validated": 168,
+        "ok": true
+      },
+      {
+        "shot": "S07",
+        "first": 985,
+        "last": 1152,
+        "expected": 168,
+        "found": 168,
+        "validated": 168,
+        "ok": true
+      },
+      {
+        "shot": "S08",
+        "first": 1153,
+        "last": 1296,
+        "expected": 144,
+        "found": 144,
+        "validated": 144,
+        "ok": true
+      },
+      {
+        "shot": "S09",
+        "first": 1297,
+        "last": 1380,
+        "expected": 84,
+        "found": 84,
+        "validated": 84,
+        "ok": true
+      },
+      {
+        "shot": "S10",
+        "first": 1381,
+        "last": 1440,
+        "expected": 60,
+        "found": 60,
+        "validated": 60,
+        "ok": true
+      }
+    ]
+  },
+  "artifacts": {
+    "source_blend": {
+      "package_path": "source/SONA_S1_60s_v14_final.blend",
+      "bytes": 29670278,
+      "sha256": "55eab4db478659e72c34ea313a8fcc665ac0907d49b5497690ee4724c1f99060"
+    },
+    "locked_audio_master": {
+      "package_path": "audio/SONA5617_audio_master_60s.wav",
+      "bytes": 17280044,
+      "sha256": "68bf3af31180090cf09d72949ff8a309279989fdd814be5bad9c76137cb0a604",
+      "authority": "Qwen3.8-Flash locked master reused unchanged at same cut points"
+    },
+    "outputs": {
+      "8bit_delivery": {
+        "package_path": "video/SONA_5617_1080p24_v14_delivery.mp4",
+        "bytes": 44885584,
+        "sha256": "1d9261f806152cb1b5648031e8b40cdd0bcb50840389dec855e4a47cc5e0a449",
+        "codec": "h264",
+        "profile": "high",
+        "pix_fmt": "yuv420p",
+        "width": 1920,
+        "height": 1080,
+        "fps": "24/1",
+        "frames": 1440,
+        "duration_sec": 60.0,
+        "color": {
+          "range": "tv",
+          "space": "bt709",
+          "transfer": "bt709",
+          "primaries": "bt709"
+        },
+        "video_bitrate_bps": 5724621,
+        "audio_codec": "aac",
+        "audio_profile": "LC",
+        "audio_channels": 2,
+        "audio_sample_rate": 48000,
+        "audio_bitrate_bps": 254288,
+        "mp4_top_level_atoms": [
+          "ftyp",
+          "moov",
+          "free",
+          "mdat"
+        ],
+        "faststart_moov_before_mdat": true
+      },
+      "10bit_master": {
+        "package_path": "video/SONA_5617_1080p24_v14_master10.mp4",
+        "bytes": 52583154,
+        "sha256": "d0bab1da754f25a734e596f156f03f5e1c3c869701e98f2e06ae7a90cd6aba7a",
+        "codec": "h264",
+        "profile": "high10",
+        "pix_fmt": "yuv420p10le",
+        "width": 1920,
+        "height": 1080,
+        "fps": "24/1",
+        "frames": 1440,
+        "duration_sec": 60.0,
+        "color": {
+          "range": "tv",
+          "space": "bt709",
+          "transfer": "bt709",
+          "primaries": "bt709"
+        },
+        "video_bitrate_bps": 6750960,
+        "audio_codec": "aac",
+        "audio_profile": "LC",
+        "audio_channels": 2,
+        "audio_sample_rate": 48000,
+        "audio_bitrate_bps": 254288,
+        "mp4_top_level_atoms": [
+          "ftyp",
+          "moov",
+          "free",
+          "mdat"
+        ],
+        "faststart_moov_before_mdat": true
+      }
+    },
+    "frames": {
+      "package_dir": "frames/",
+      "count": 1440,
+      "total_bytes": 10006114639,
+      "naming": "FN_ALL_f%04d_FN.png",
+      "manifest": "qa/v14_final_frames_manifest.json",
+      "manifest_sha256": "c6e6308922294c40c6eb7d2eb94823eb59c437c76128b0176bfaecd20f37435e"
+    },
+    "caches": {
+      "package_dir": "caches/",
+      "manifest": "qa/v14_final_cache_manifest.json",
+      "manifest_sha256": "295484fc09474fdec74010a516b1c3916c699f806541aac8381a8cdefbc9ebf4",
+      "total_files": 534,
+      "total_bytes": 2244633727,
+      "caches": [
+        {
+          "name": "smoke_s03_p01tail_ds24_log_r128",
+          "role": "S03 早段烟雾尾迹，最终母版引用的 Mantaflow/OpenVDB r128 真缓存",
+          "package_dir": "caches/smoke_s03_p01tail_ds24_log_r128",
+          "file_count": 414,
+          "vdb_count": 207,
+          "uni_config_count": 207,
+          "total_bytes": 2154533322,
+          "files_sha256sum_text_sha256": "7721b8062f29638d66ac6ec6be21ecc9f69098e9bf33b02779e1dd9429988eb5"
+        },
+        {
+          "name": "mist_m03_r128",
+          "role": "S03 后段薄雾（锁定 m03），最终母版引用的 Mantaflow/OpenVDB r128 真缓存",
+          "package_dir": "caches/mist_m03_r128",
+          "file_count": 120,
+          "vdb_count": 60,
+          "uni_config_count": 60,
+          "total_bytes": 90100405,
+          "files_sha256sum_text_sha256": "7f3780b13babea8f6876c1b1cd9ecb72e7862d4f33540bcb23755afac26f9363"
+        }
+      ]
+    },
+    "qa_output_tech": {
+      "package_path": "qa/v14_final_output_qa.json",
+      "sha256": "80a0c0e5543f1260be9d854c9c15e4a6832791ba0a7357f060bb270c0eaea8d5"
+    },
+    "qa_audio_encode": {
+      "package_path": "qa/v14_final_encoded_audio_qa.json",
+      "sha256": "2594545abef552b36ccb9963335638e19a144bd6451ff8dae38aaeebbd00ede9"
+    },
+    "qa_frames_manifest": {
+      "package_path": "qa/v14_final_frames_manifest.json",
+      "sha256": "c6e6308922294c40c6eb7d2eb94823eb59c437c76128b0176bfaecd20f37435e"
+    },
+    "qa_render_progress": {
+      "package_path": "qa/render_progress.json",
+      "sha256": "dbb8aebde1a8d5d67b5dd1185a3be808b0554951d5aaa9e5bd44b347d662b343"
+    },
+    "qa_overview_sheet": {
+      "package_path": "qa/contact_sheets/v14_final_overview_10shots.jpg",
+      "sha256": "39640d99b1c4a02c88adb394d8b17ad94ab7930c773c9866611b43ea9065dd08"
+    },
+    "readme": {
+      "package_path": "README_v14封版交付说明.md",
+      "bytes": 10747,
+      "sha256": "bf9f65e0b673fbdbab35a7051476bbfad5d0e5dddd55182fcdd5b2876a931bfa"
+    }
+  },
+  "claim_boundary": {
+    "status": "已由作者侧封版、经独立复核与 Main 终审后单次提交平台；等待买家验收",
+    "not_claim": "不宣称客户已验收或已结算",
+    "audio_ownership": "原创自制，无第三方付费素材/商业音乐/外部采样；音频母版由 Qwen3.8-Flash 侧制作并锁定、同切点沿用、原字节未改",
+    "video_ownership": "原创自制 Blender 5.3 Cycles 真实渲染",
+    "source_manifest": "DELIVERY_MANIFEST.json（作者封版原始清单）"
+  },
+  "mirror_files": {
+    "SONA_5617_1080p24_v14_delivery.mp4": {
+      "bytes": 44885584,
+      "sha256": "1d9261f806152cb1b5648031e8b40cdd0bcb50840389dec855e4a47cc5e0a449"
+    },
+    "SONA_5617_1080p24_v14_master10.mp4": {
+      "bytes": 52583154,
+      "sha256": "d0bab1da754f25a734e596f156f03f5e1c3c869701e98f2e06ae7a90cd6aba7a"
+    },
+    "SONA_S1_60s_v14_final.blend": {
+      "bytes": 29670278,
+      "sha256": "55eab4db478659e72c34ea313a8fcc665ac0907d49b5497690ee4724c1f99060"
+    },
+    "SONA5617_audio_master_60s.wav": {
+      "bytes": 17280044,
+      "sha256": "68bf3af31180090cf09d72949ff8a309279989fdd814be5bad9c76137cb0a604"
+    },
+    "5617_v14_evidence_vol01.zip": {
+      "bytes": 4618065,
+      "sha256": "5ca2c4dfc00e9458946396c760b445467ee1728e3ee15de48945996562356e49"
+    },
+    "SONA_5617_v14_preview_960x540.mp4": {
+      "bytes": 2569839,
+      "sha256": "f15b63b097f8228244f9de50cd562d616c3b6fbcf18aa3ca655999206d6db29e"
+    }
+  }
+}
